@@ -33,7 +33,7 @@ Designers, developers, product managers, researchers, and anyone interested in h
 
 ### 3. How to Use This Repo
 - Getting started with the frameworks
-- How to contribute
+- [How to contribute](https://github.com/ErikaOnFire/humane-tech-framework/blob/main/CONTRIBUTING.md)
 - Roadmap and current status
 
 ### 4. Case Studies & Examples
