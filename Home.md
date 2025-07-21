@@ -14,7 +14,7 @@ Designers, developers, product managers, researchers, and anyone interested in h
 ## 📚 Wiki Structure
 
 ### 1. About & Vision
-- [The problem with current tech]((https://www.buildinghumanetech.com/#collective-action))
+- [The problem with current tech](https://www.buildinghumanetech.com/#collective-action)
 - The four [Promises of Humane Technology](https://www.buildinghumanetech.com/#promises):  
   - Cared for  
   - Present  
